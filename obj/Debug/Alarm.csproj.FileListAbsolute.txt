@@ -1,0 +1,8 @@
+C:\Users\USER1\source\repos\Alarm\Alarm\bin\Debug\Alarm.exe.config
+C:\Users\USER1\source\repos\Alarm\Alarm\bin\Debug\Alarm.exe
+C:\Users\USER1\source\repos\Alarm\Alarm\bin\Debug\Alarm.pdb
+C:\Users\USER1\source\repos\Alarm\Alarm\obj\Debug\Alarm.csproj.AssemblyReference.cache
+C:\Users\USER1\source\repos\Alarm\Alarm\obj\Debug\Alarm.csproj.CoreCompileInputs.cache
+C:\Users\USER1\source\repos\Alarm\Alarm\obj\Debug\Alarm.exe
+C:\Users\USER1\source\repos\Alarm\Alarm\obj\Debug\Alarm.pdb
+C:\Users\USER1\source\repos\Alarm\Alarm\obj\Debug\Alarm.exe.config
